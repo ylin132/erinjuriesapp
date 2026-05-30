@@ -1,0 +1,14 @@
+Package: erinjuriesapp
+Title: Explore ER Injuries Data with Shiny
+Version: 0.0.0.9000
+Authors@R: person("Ying", "Lin", email = "INSERT_YOUR_EMAIL_", role = c("aut", "cre"))
+Description: A Shiny application for exploring the 2017 NEISS ER injuries data used in Mastering Shiny. The app provides summary tables, plots, narrative browsing by body part, and an extra injury-rate exploration tab.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    shiny,
+    tidyverse,
+    vroom,
+    DT
